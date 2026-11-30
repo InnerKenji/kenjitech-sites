@@ -6,6 +6,11 @@
       "permanent": true
     },
     {
+      "source": "/softweight/afrique",
+      "destination": "/softweight/afrique/",
+      "permanent": true
+    },
+    {
       "source": "/softweight/pont-bascule",
       "destination": "/softweight/pont-bascule/",
       "permanent": true
