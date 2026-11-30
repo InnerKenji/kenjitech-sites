@@ -14,6 +14,11 @@ SoftWEIGHT (à ne pas confondre avec les « soft weights » de fitness) est un l
 - [VGM SOLAS : méthodes 1 et 2](https://www.kenjitech.org/softweight/vgm-solas/)
 - [Pesage cacao et café](https://www.kenjitech.org/softweight/pesage-cacao-cafe/)
 - [Logiciel de pesage en Afrique](https://www.kenjitech.org/softweight/afrique/) : SoftWEIGHT en service au Cameroun et au Tchad, installable dans tout pays d'Afrique (installation et formation à distance, fonctionne sans Internet).
+- [Métrologie et pesage industriel – KENJITECH Douala](https://www.kenjitech.org/services/metrologie-pesage/)
+- [Thermographie infrarouge – KENJITECH Douala](https://www.kenjitech.org/services/thermographie-infrarouge/)
+- [Contrôle d'épaisseur par ultrasons – KENJITECH Douala](https://www.kenjitech.org/services/controle-epaisseur-ultrasons/)
+- [Supervision industrielle – KENJITECH Douala](https://www.kenjitech.org/services/supervision-industrielle/)
+- [Systèmes de péage – KENJITECH Douala](https://www.kenjitech.org/services/systemes-de-peage/)
 - [KENJITECH, intégrateur à Douala](https://www.kenjitech.org/) : pesage, métrologie, supervision industrielle, péage, thermographie infrarouge, ultrasons, électricité
 
 ## Contact

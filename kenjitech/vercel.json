@@ -1,6 +1,31 @@
 {
   "redirects": [
     {
+      "source": "/services/systemes-de-peage",
+      "destination": "/services/systemes-de-peage/",
+      "permanent": true
+    },
+    {
+      "source": "/services/supervision-industrielle",
+      "destination": "/services/supervision-industrielle/",
+      "permanent": true
+    },
+    {
+      "source": "/services/controle-epaisseur-ultrasons",
+      "destination": "/services/controle-epaisseur-ultrasons/",
+      "permanent": true
+    },
+    {
+      "source": "/services/thermographie-infrarouge",
+      "destination": "/services/thermographie-infrarouge/",
+      "permanent": true
+    },
+    {
+      "source": "/services/metrologie-pesage",
+      "destination": "/services/metrologie-pesage/",
+      "permanent": true
+    },
+    {
       "source": "/softweight",
       "destination": "/softweight/",
       "permanent": true
