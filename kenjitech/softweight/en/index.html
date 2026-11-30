@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#012a4c">
+<title>Weighbridge Software for Africa | SoftWEIGHT</title>
+<meta name="description" content="SoftWEIGHT weighbridge and weighing software, made in Cameroon: truck weighing, VGM SOLAS, tickets with QR code, works offline. In English and French.">
+<link rel="canonical" href="https://www.kenjitech.org/softweight/en/">
+<link rel="alternate" hreflang="en" href="https://www.kenjitech.org/softweight/en/">
+<link rel="alternate" hreflang="fr" href="https://www.kenjitech.org/softweight/">
+<link rel="alternate" hreflang="x-default" href="https://www.kenjitech.org/softweight/">
+<link rel="icon" type="image/svg+xml" href="../assets/softweight.svg">
+<link rel="apple-touch-icon" href="../assets/kenjitech-logo.png">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="KENJITECH">
+<meta property="og:locale" content="en_GB">
+<meta property="og:title" content="SoftWEIGHT, weighbridge software for Africa">
+<meta property="og:description" content="SoftWEIGHT weighbridge and weighing software, made in Cameroon: truck weighing, VGM SOLAS, tickets with QR code, works offline. In English and French.">
+<meta property="og:url" content="https://www.kenjitech.org/softweight/en/">
+<meta property="og:image" content="https://www.kenjitech.org/softweight/assets/og-softweight.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@800;900&family=IBM+Plex+Sans:wght@400;600&family=Share+Tech+Mono&display=swap">
+<style>
+:root{--bg:#fff;--soft:#f4f7fa;--edge:#d6e0ea;--navy:#023d6e;--ink:#0f1d2b;--dim:#4b5e71;--amber:#f5a71b;--amber-ink:#a86a00;--h:#023d6e;--deep:#012a4c;
+--f-display:"Big Shoulders Display","Arial Narrow",Impact,sans-serif;--f-body:"IBM Plex Sans",system-ui,"Segoe UI",sans-serif;--f-mono:"Share Tech Mono",ui-monospace,Consolas,monospace;color-scheme:light}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:16px/1.65 var(--f-body);margin:0;overflow-x:hidden}
+a{color:inherit}:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
+.wrap{max-width:1200px;margin:0 auto;padding-inline:16px}
+h1,h2,h3{font-family:var(--f-display);line-height:.95;margin:0;text-wrap:balance;font-weight:800;text-transform:uppercase}
+h1{font-size:clamp(2.8rem,8vw,6.2rem);color:#fff}
+h2{font-size:clamp(2.2rem,5vw,3.8rem);color:var(--h)}
+h3{font-size:1.4rem;color:var(--h);letter-spacing:.02em}
+p{margin:0}
+.eyebrow{font:500 .8rem/1.3 var(--f-mono);letter-spacing:.18em;text-transform:uppercase;color:var(--amber-ink)}
+.lead{color:var(--dim);font-size:1.12rem;max-width:68ch}
+.txt{color:var(--dim);max-width:68ch}.txt+.txt{margin-top:12px}
+section{padding-block:clamp(64px,9vw,112px);position:relative;scroll-margin-top:64px}
+.sec-head{display:grid;gap:16px;margin-bottom:40px}
+.btn{display:inline-flex;align-items:center;gap:10px;font:600 1rem/1 var(--f-body);padding:15px 22px;border-radius:999px;text-decoration:none}
+.btn-amber{background:var(--amber);color:#1c1200}.btn-amber:hover{background:#ffbd45}
+.btn-line{color:#fff;box-shadow:inset 0 0 0 1.5px #ffffff88}.btn-line:hover{background:#fff;color:var(--navy)}
+.blue{background:linear-gradient(180deg,var(--navy),#03345e);color:#fff;--h:#fff;--ink:#fff;--dim:#bcd0e3;--edge:#ffffff2e;--amber-ink:var(--amber)}
+.wm{overflow:clip}.wm::after{content:"";position:absolute;width:min(46vw,520px);aspect-ratio:1;right:-6vw;top:50%;translate:0 -50%;background:url("../assets/kenjitech-logo.png") center/contain no-repeat;opacity:.05;pointer-events:none}
+.wm.left::after{right:auto;left:-6vw}.wm>.wrap{position:relative;z-index:1}
+header.top{position:fixed;top:0;left:0;right:0;z-index:50;background:var(--deep);border-bottom:1px solid #ffffff1f}
+.top .wrap{display:flex;align-items:center;gap:18px;padding-block:12px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font:800 1.4rem/1 var(--f-display);letter-spacing:.06em;color:#fff}
+.brand .disc{width:40px;height:40px;border-radius:50%;background:#fff;display:grid;place-items:center;flex:none}.brand img{width:32px;height:32px}
+nav.menu{display:flex;gap:4px;margin-left:auto;font-size:.92rem;flex-wrap:wrap;justify-content:flex-end}
+nav.menu a{text-decoration:none;color:#c9d9e8;padding:8px 10px;border-radius:6px;white-space:nowrap}
+nav.menu a:hover{color:#fff;background:#ffffff14}nav.menu a[aria-current]{color:#1c1200;background:var(--amber)}
+@media (max-width:900px){.top .wrap{flex-wrap:wrap;gap:8px}nav.menu{margin-left:0;width:100%;flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;font-size:.85rem}.hero{padding-top:150px}}
+.hero{padding-top:clamp(120px,14vw,170px)}
+.crumb{font:500 .8rem/1 var(--f-mono);letter-spacing:.08em;color:#bcd0e3;margin-bottom:22px}.crumb a{color:#bcd0e3}
+.kick{display:flex;align-items:center;gap:12px;margin-bottom:18px}.kick img{width:40px;height:40px;background:#fff;border-radius:9px;padding:3px}
+.hero .lead{margin-top:22px}.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.card{border:1px solid var(--edge);border-radius:16px;padding:24px;background:#fff;display:grid;gap:10px;align-content:start}
+.blue .card{background:#ffffff0d}
+.card p{color:var(--dim)}
+.card .tag{font:500 .75rem/1.3 var(--f-mono);letter-spacing:.12em;text-transform:uppercase;color:var(--amber-ink)}
+.steps{counter-reset:s;display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.steps li{list-style:none;border-top:3px solid var(--amber);padding-top:16px;color:var(--dim)}
+.steps li b{display:block;font:800 1.3rem/1.1 var(--f-display);text-transform:uppercase;color:var(--h);margin-bottom:8px}
+.steps li b::before{counter-increment:s;content:"0" counter(s) " ";color:var(--amber)}
+ul.checks{padding:0;margin:0;display:grid;gap:10px}ul.checks li{list-style:none;padding-left:28px;position:relative;color:var(--dim)}
+ul.checks li::before{content:"✓";position:absolute;left:0;color:var(--amber);font-weight:700}
+.two{display:grid;gap:40px;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));align-items:start}
+.refs{display:flex;flex-wrap:wrap;gap:10px}.refs span{border:1px solid var(--edge);border-radius:999px;padding:8px 16px;font-weight:600}
+.faq{display:grid;gap:12px;max-width:900px}
+.qa{border:1px solid var(--edge);border-radius:14px;background:#fff;padding:0 22px}
+.qa summary{cursor:pointer;list-style:none;font:600 1.1rem/1.35 var(--f-body);color:var(--navy);padding:18px 30px 18px 0;position:relative}
+.qa summary::-webkit-details-marker{display:none}
+.qa summary::after{content:"+";position:absolute;right:0;top:14px;font:500 1.5rem/1 var(--f-mono);color:var(--amber-ink)}
+.qa[open] summary::after{content:"–"}.qa p{color:var(--dim);margin:0 0 18px;line-height:1.6}
+.coord{display:grid;gap:2px;margin-top:14px}.coord span{font:500 .78rem/1 var(--f-mono);letter-spacing:.14em;text-transform:uppercase;color:var(--amber)}.coord b{font-size:1.2rem}
+.more{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.more a{display:block;border:1px solid var(--edge);border-radius:14px;padding:18px 20px;text-decoration:none;font-weight:600;color:var(--navy);background:#fff}
+.more a:hover{border-color:var(--amber)}
+table.spec{width:100%;border-collapse:collapse;margin-top:8px}table.spec th,table.spec td{text-align:left;vertical-align:top;padding:12px 14px;border-bottom:1px solid var(--edge)}table.spec th{font:500 .78rem/1.3 var(--f-mono);letter-spacing:.1em;text-transform:uppercase;color:var(--amber-ink)}table.spec td:first-child{font-weight:600;color:var(--h);width:34%}table.spec td{color:var(--dim)}
+.toc{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}.toc a{border:1px solid #ffffff55;border-radius:999px;padding:8px 14px;text-decoration:none;font-size:.9rem;color:#fff}
+@media (max-width:600px){table.spec td:first-child{width:40%}table.spec th,table.spec td{padding:10px 8px;font-size:.92rem}}
+footer{color:var(--dim);font-size:.88rem}footer .wrap{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-between;padding-block:26px}footer b{color:var(--navy)}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://www.kenjitech.org/softweight/en/#webpage", "url": "https://www.kenjitech.org/softweight/en/", "name": "Weighbridge Software for Africa | SoftWEIGHT", "description": "SoftWEIGHT weighbridge and weighing software, made in Cameroon: truck weighing, VGM SOLAS, tickets with QR code, works offline. In English and French.", "inLanguage": "en", "isPartOf": {"@id": "https://www.kenjitech.org/#website"}, "about": {"@id": "https://www.kenjitech.org/softweight/#software"}, "publisher": {"@id": "https://www.kenjitech.org/#organization"}}, {"@type": "SoftwareApplication", "@id": "https://www.kenjitech.org/softweight/#software", "name": "SoftWEIGHT", "url": "https://www.kenjitech.org/softweight/", "applicationCategory": "BusinessApplication", "applicationSubCategory": "Logiciel de pesage et de traçabilité", "author": {"@id": "https://www.kenjitech.org/#organization"}, "publisher": {"@id": "https://www.kenjitech.org/#organization"}, "inLanguage": ["en", "fr"], "description": "Weighbridge and weighing software made in Cameroon by KENJITECH: truck weighing, axle weighers, pallet scales, VGM SOLAS, tickets with QR code, Excel and PDF reports, offline operation with cloud sync."}, {"@type": ["Organization", "ProfessionalService"], "@id": "https://www.kenjitech.org/#organization", "name": "KENJITECH", "alternateName": ["Kenji Tech", "Kenjitech"], "url": "https://www.kenjitech.org/", "logo": "https://www.kenjitech.org/assets/kenjitech-logo.png", "telephone": "+237697787475", "email": "contact@kenjitech.org", "address": {"@type": "PostalAddress", "addressLocality": "Douala", "addressCountry": "CM"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "KENJITECH", "item": "https://www.kenjitech.org/"}, {"@type": "ListItem", "position": 2, "name": "SoftWEIGHT", "item": "https://www.kenjitech.org/softweight/"}, {"@type": "ListItem", "position": 3, "name": "English", "item": "https://www.kenjitech.org/softweight/en/"}]}, {"@type": "FAQPage", "@id": "https://www.kenjitech.org/softweight/en/#faq", "mainEntity": [{"@type": "Question", "name": "Is SoftWEIGHT available in English?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. SoftWEIGHT is available in English and in French."}}, {"@type": "Question", "name": "Which countries do you serve?", "acceptedAnswer": {"@type": "Answer", "text": "SoftWEIGHT is made in Cameroon and used across Central Africa. It can be installed in any African country, including Nigeria, Ghana and anglophone Cameroon: installation and user training are done remotely, free of charge."}}, {"@type": "Question", "name": "Does it work when the Internet is down?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. SoftWEIGHT keeps weighing and recording on the local network without Internet. When the connection comes back, all data is synchronised automatically."}}, {"@type": "Question", "name": "Is my weighing indicator compatible?", "acceptedAnswer": {"@type": "Answer", "text": "SoftWEIGHT reads every indicator on the market: Mettler Toledo, Avery Weigh-Tronix, Rice Lake, Precia Molen, Dini Argeo, Bilanciai, Laumas, Flintec, Cardinal, Fairbanks and many more, over RS232, RS422, RS485, USB, Bluetooth, TCP/IP or Modbus."}}, {"@type": "Question", "name": "Does SoftWEIGHT handle SOLAS VGM?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. SoftWEIGHT calculates the Verified Gross Mass with method 1 (weighbridge) or method 2 (sum of lots) and prints the VGM document with the authorised signatory."}}]}]}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="brand" href="../"><span class="disc"><img src="../assets/kenjitech-logo.png" alt="Logo KENJITECH"></span>KENJITECH</a>
+<nav class="menu" aria-label="Navigation"><a href="../" hreflang="fr">Français</a><a href="#features">Features</a><a href="#countries">Countries</a><a href="#faq">FAQ</a><a href="#contact">Contact</a></nav>
+</div></header>
+<main>
+<section class="hero blue"><div class="wrap">
+<p class="crumb"><a href="/" target="_blank" rel="noopener">KENJITECH</a> › <a href="../" hreflang="fr">SoftWEIGHT</a> › English</p>
+<div class="kick"><img src="../assets/softweight.svg" alt="SoftWEIGHT logo" width="40" height="40"><span class="eyebrow">Weighbridge software · made in Cameroon</span></div>
+<h1>Weighbridge software for Africa</h1>
+<p class="lead">SoftWEIGHT is weighbridge and weighing software designed in Cameroon by KENJITECH, the leading weighing software in Central Africa. More than 100 licences are in use in Cameroon and Central Africa, with more than 10 million weighings recorded. It is built for African sites: Internet outages, indicators of every brand, ports and export.</p>
+<div class="ctas"><a class="btn btn-amber" href="#contact">Request a demo</a><a class="btn btn-line" href="../" hreflang="fr">Version française</a></div>
+</div></section>
+<section class="wm" id="features"><div class="wrap">
+<div class="sec-head"><p class="eyebrow">Features</p><h2>Everything a weighbridge needs</h2><p class="lead">The full list of features is on the <a href="../fonctionnalites/" hreflang="fr">technical sheet</a> (in French).</p></div>
+<div class="grid">
+<div class="card"><span class="tag">Feature</span><h3>Truck weighing</h3><p>First and second weighing, automatic net weight, weight read straight from the indicator: no retyping.</p></div>
+<div class="card"><span class="tag">Feature</span><h3>Weight shown in green or red</h3><p>The display turns green when the weight is read and shows a red 0 when the indicator is disconnected.</p></div>
+<div class="card"><span class="tag">Feature</span><h3>Tickets with QR code</h3><p>Compact tickets, half-A4 and A4 weighing slips, original and copy, duplicates clearly marked.</p></div>
+<div class="card"><span class="tag">Feature</span><h3>Reports and statistics</h3><p>Filters by period, customer, product or carrier; charts per customer, product and supplier; Excel and PDF exports.</p></div>
+<div class="card"><span class="tag">Feature</span><h3>VGM SOLAS</h3><p>Method 1 on the weighbridge, method 2 by sum of lots, VGM document with the authorised signatory.</p></div>
+<div class="card"><span class="tag">Feature</span><h3>Gates, lights and cameras</h3><p>Traffic lights, barriers, cameras and number-plate recognition driven from the software.</p></div>
+<div class="card"><span class="tag">Feature</span><h3>Lot weighing and traceability</h3><p>Pallet scales, bagging machines and conveyor scales; lots traced from reception to export.</p></div>
+<div class="card"><span class="tag">Feature</span><h3>ERP links</h3><p>Interfaces with Sage, SAP and other ERPs; invoicing and accounting depending on your activity.</p></div>
+</div>
+</div></section>
+<section class="blue"><div class="wrap two">
+<div><p class="eyebrow">Why SoftWEIGHT</p><h2 style="margin:14px 0 18px">Built for African sites</h2>
+<p class="txt">A weighbridge cannot stop because the Internet is down. SoftWEIGHT keeps weighing on the local network and only needs an ordinary Windows PC.</p></div>
+<ul class="checks">
+<li>Works offline, then syncs everything when the connection returns</li>
+<li>Lightweight: 150 MB installer, 4 GB of RAM is enough</li>
+<li>Compatible with every weighing indicator on the market</li>
+<li>Perpetual licence tied to the weighing station</li>
+<li>Free remote installation and user training</li>
+<li>More than 8 years in operation, more than 10 million weighings recorded</li>
+</ul>
+</div></section>
+<section class="wm left" id="countries"><div class="wrap">
+<div class="sec-head"><p class="eyebrow">Where we work</p><h2>From Cameroon to all of Africa</h2></div>
+<div class="grid">
+<div class="card"><span class="tag">Country</span><h3>Cameroon</h3><p>Made in Douala, in service at weighbridges, factories, quarries and cocoa and coffee exporters across the country.</p></div>
+<div class="card"><span class="tag">Country</span><h3>Nigeria and Ghana</h3><p>Quarries, cement, mining, agribusiness and ports: SoftWEIGHT can be installed and supported remotely, in English.</p></div>
+<div class="card"><span class="tag">Country</span><h3>Central Africa</h3><p>Already in service in Chad. Gabon, Congo, Equatorial Guinea and the Central African Republic are served from Douala.</p></div>
+<div class="card"><span class="tag">Country</span><h3>Everywhere in Africa</h3><p>All you need is a Windows PC, your weighing indicator and an Internet connection for the installation.</p></div>
+</div>
+</div></section>
+<section class="wm" id="faq"><div class="wrap">
+<div class="sec-head"><p class="eyebrow">FAQ</p><h2>Your questions</h2></div>
+<div class="faq">
+<details class="qa"><summary>Is SoftWEIGHT available in English?</summary><p>Yes. SoftWEIGHT is available in English and in French.</p></details>
+<details class="qa"><summary>Which countries do you serve?</summary><p>SoftWEIGHT is made in Cameroon and used across Central Africa. It can be installed in any African country, including Nigeria, Ghana and anglophone Cameroon: installation and user training are done remotely, free of charge.</p></details>
+<details class="qa"><summary>Does it work when the Internet is down?</summary><p>Yes. SoftWEIGHT keeps weighing and recording on the local network without Internet. When the connection comes back, all data is synchronised automatically.</p></details>
+<details class="qa"><summary>Is my weighing indicator compatible?</summary><p>SoftWEIGHT reads every indicator on the market: Mettler Toledo, Avery Weigh-Tronix, Rice Lake, Precia Molen, Dini Argeo, Bilanciai, Laumas, Flintec, Cardinal, Fairbanks and many more, over RS232, RS422, RS485, USB, Bluetooth, TCP/IP or Modbus.</p></details>
+<details class="qa"><summary>Does SoftWEIGHT handle SOLAS VGM?</summary><p>Yes. SoftWEIGHT calculates the Verified Gross Mass with method 1 (weighbridge) or method 2 (sum of lots) and prints the VGM document with the authorised signatory.</p></details>
+</div>
+</div></section>
+<section class="blue" id="contact"><div class="wrap two">
+<div><p class="eyebrow">Contact</p><h2 style="margin-top:14px">Let's weigh your project</h2>
+<p class="lead" style="margin-top:16px">Tell us about your site: we will come back to you with a demo and the SoftWEIGHT edition that fits your installation.</p>
+<div class="ctas"><a class="btn btn-amber" href="https://wa.me/237697787475" target="_blank" rel="noopener">WhatsApp us</a><a class="btn btn-line" href="mailto:contact@kenjitech.org?cc=kenjikarim@gmail.com">Send an e-mail</a></div></div>
+<div><div class="coord"><span>Phone and WhatsApp</span><b>+237 697 78 74 75</b></div>
+<div class="coord"><span>E-mail</span><b>contact@kenjitech.org</b><b style="font-weight:400;font-size:.95em;opacity:.85">kenjikarim@gmail.com</b></div>
+<div class="coord"><span>Publisher</span><b>KENJITECH · Douala, Cameroon</b></div></div>
+</div></section>
+<section class="wm" style="padding-block:56px"><div class="wrap">
+<p class="eyebrow" style="margin-bottom:16px">See also (in French)</p>
+<div class="more"><a href="../" hreflang="fr">SoftWEIGHT · version française →</a><a href="../pont-bascule/" hreflang="fr">Logiciel de pont-bascule →</a><a href="../vgm-solas/" hreflang="fr">VGM SOLAS →</a><a href="../captures/" hreflang="fr">Screenshots →</a><a href="../videos/" hreflang="fr">Videos →</a><a href="/" target="_blank" rel="noopener">KENJITECH ↗</a></div>
+</div></section>
+</main>
+<footer><div class="wrap"><span><b>ETS KENJITECH</b> · Douala, Cameroon · RCCM RC/DLA/2021/A/2021</span><span>SoftWEIGHT is designed and developed by <a href="/" target="_blank" rel="noopener" style="color:var(--navy);font-weight:600">KENJITECH ↗</a></span></div></footer>
+</body>
+</html>

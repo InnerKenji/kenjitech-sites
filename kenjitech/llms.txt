@@ -13,6 +13,7 @@ SoftWEIGHT (à ne pas confondre avec les « soft weights » de fitness) est un l
 - [Logiciel de pont-bascule](https://www.kenjitech.org/softweight/pont-bascule/)
 - [VGM SOLAS : méthodes 1 et 2](https://www.kenjitech.org/softweight/vgm-solas/)
 - [Pesage cacao et café](https://www.kenjitech.org/softweight/pesage-cacao-cafe/)
+- [Weighbridge software for Africa (English)](https://www.kenjitech.org/softweight/en/) : SoftWEIGHT in English, for Nigeria, Ghana, anglophone Cameroon and all of Africa.
 - [Logiciel de pesage en Afrique](https://www.kenjitech.org/softweight/afrique/) : SoftWEIGHT en service au Cameroun et au Tchad, installable dans tout pays d'Afrique (installation et formation à distance, fonctionne sans Internet).
 - [Métrologie et pesage industriel – KENJITECH Douala](https://www.kenjitech.org/services/metrologie-pesage/)
 - [Thermographie infrarouge – KENJITECH Douala](https://www.kenjitech.org/services/thermographie-infrarouge/)

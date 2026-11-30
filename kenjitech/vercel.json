@@ -1,6 +1,11 @@
 {
   "redirects": [
     {
+      "source": "/softweight/en",
+      "destination": "/softweight/en/",
+      "permanent": true
+    },
+    {
       "source": "/services/systemes-de-peage",
       "destination": "/services/systemes-de-peage/",
       "permanent": true
