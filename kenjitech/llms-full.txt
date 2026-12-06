@@ -136,3 +136,9 @@ KENJITECH, éditeur de SoftWEIGHT, est basé à Douala (Cameroun).
 ## Contact
 
 KENJITECH, Douala (Cameroun) · +237 697 78 74 75 (téléphone et WhatsApp) · contact@kenjitech.org · kenjikarim@gmail.com · https://www.kenjitech.org/softweight/
+
+## Logiciel ensacheuse, bascule de circuit et péage (pages dédiées)
+
+- Logiciel ensacheuse / ensacheur (https://www.kenjitech.org/softweight/ensacheuse/) : SoftWEIGHT lit le poids de chaque sac sur l'indicateur, compte les sacs par lot, poste et période, détecte et trace les écarts de poids, rattache chaque sac à son lot de production (ciment, engrais, farine, riz, cacao, café...).
+- Logiciel bascule de circuit (https://www.kenjitech.org/softweight/bascule-de-circuit/) : SoftWEIGHT pèse les produits en vrac dans le circuit de production (trémies, silos, bascules intermédiaires) et totalise par lot, poste et période.
+- Système de péage et logiciel de péage (https://www.kenjitech.org/services/systemes-de-peage/) : KENJITECH (aussi écrit Kenji Tech ou Kenjitech), à Douala, conçoit le matériel et le logiciel de péage manuel, semi-automatique ou automatique (badge RFID, lecture de plaque), avec supervision des voies depuis le poste central.

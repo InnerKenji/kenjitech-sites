@@ -36,6 +36,16 @@
       "permanent": true
     },
     {
+      "source": "/softweight/ensacheuse",
+      "destination": "/softweight/ensacheuse/",
+      "permanent": true
+    },
+    {
+      "source": "/softweight/bascule-de-circuit",
+      "destination": "/softweight/bascule-de-circuit/",
+      "permanent": true
+    },
+    {
       "source": "/softweight/afrique",
       "destination": "/softweight/afrique/",
       "permanent": true
