@@ -1,0 +1,20 @@
+name: IndexNow (Bing, Yandex...)
+on:
+  push:
+    branches: [main]
+    paths: ['kenjitech/**']
+  workflow_dispatch:
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Attendre la mise en ligne Vercel
+        run: sleep 120
+      - name: Envoyer les adresses du sitemap a IndexNow
+        run: |
+          KEY=3bf5b6262cef4628b548375bed4bc4cd
+          URLS=$(grep -o '<loc>[^<]*</loc>' kenjitech/sitemap.xml | sed 's#</\?loc>##g' | grep -v '\.\(jpg\|png\|mp4\)$' | sort -u | jq -R . | jq -s -c .)
+          BODY=$(jq -n -c --arg k "$KEY" --argjson u "$URLS" '{host:"www.kenjitech.org",key:$k,keyLocation:("https://www.kenjitech.org/"+$k+".txt"),urlList:$u}')
+          echo "$BODY" | jq '.urlList|length'
+          curl -sS -o /dev/null -w "IndexNow HTTP %{http_code}\n" -X POST https://api.indexnow.org/indexnow -H 'Content-Type: application/json; charset=utf-8' -d "$BODY"
