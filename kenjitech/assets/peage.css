@@ -1,0 +1,37 @@
+/* KENJITECH : voie de péage animée, partagée par l'accueil (#peage) et /services/systemes-de-peage/ */
+/* TOLL lane */
+.seg{display:flex;gap:4px;padding:3px;border-radius:99px;background:#ffffff10;margin:0 2px 10px;flex-wrap:wrap}
+.seg button{flex:1 1 auto;border:0;border-radius:99px;padding:9px 12px;background:transparent;color:#c9d9e8;font:600 .85rem/1 var(--f-body);cursor:pointer}
+.seg button[aria-pressed="true"]{background:var(--amber);color:#1c1200}
+#tlSvg{display:block;width:100%;height:auto;border-radius:10px;background:#16304a}
+#tlSvg .lbl{font:11px var(--f-mono);fill:#93a9bf}
+#tlSvg .lbl.dk{fill:#0d1a26}
+#tlSvg .plate{font:13px var(--f-mono);fill:#f5a71b;letter-spacing:.08em}
+#tlSvg .wire{fill:none;stroke:#ffffff26;stroke-width:1.5;stroke-dasharray:3 3;transition:stroke .2s}
+#tlSvg .wire.hot{stroke:#f5a71b;stroke-dasharray:none;stroke-width:2.5}
+#tlSvg .loop{fill:none;stroke:#7dffb055;stroke-width:2;stroke-dasharray:6 5;transition:stroke .2s,fill .2s}
+#tlSvg .loop.on{stroke:#7dffb0;fill:#7dffb018}
+#tlSvg .beam{stroke:#ff6a5a;stroke-width:1.5;stroke-dasharray:4 4;opacity:.45}
+#tlSvg .beam.cut{opacity:1;stroke-width:3;stroke-dasharray:none}
+#tlArm{transform-box:fill-box;transform-origin:50% 0;transition:transform .7s cubic-bezier(.5,0,.3,1)}
+#tlArm.up{transform:scaleY(.07)}
+.tl-ctrl{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;padding:12px 2px 4px;font:.85rem/1.3 var(--f-mono);color:#c9d9e8}
+.tl-ctrl .btn{padding:11px 18px;font-size:.92rem}
+.tl-ctrl .btn:disabled{opacity:.4;cursor:default}
+.tl-log{list-style:none;margin:8px 0 0;padding:10px 12px;border-radius:10px;background:#04110a;font:.8rem/1.55 var(--f-mono);color:#7dffb0;min-height:9.6em;display:flex;flex-direction:column;justify-content:flex-end}
+.tl-log li{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tl-log li time{color:#4f8a6a;margin-right:8px}
+.tl-log li.am{color:#f5a71b}
+@media (max-width:520px){.tl-log li{white-space:normal}}
+/* Bases pour la page /services/systemes-de-peage/ (déjà dans site.css sur l'accueil) */
+.peage-demo .demo{display:grid;grid-template-columns:.9fr 1.1fr;gap:44px;align-items:center;position:relative;z-index:1}
+.peage-demo .demo-text{display:grid;gap:14px}
+.peage-demo .demo-text ul{margin:0;padding-left:20px;color:var(--dim)}
+.peage-demo .demo-text li{margin-block:4px}
+.peage-demo .inst{border-radius:16px;padding:14px;background:#0d1a26;color:#e8f0f7;box-shadow:0 26px 50px #0f1d2b40;min-width:0}
+.peage-demo .inst-head{display:flex;justify-content:space-between;gap:10px;font:.72rem/1 var(--f-mono);letter-spacing:.14em;text-transform:uppercase;color:#93a9bf;padding:4px 4px 10px}
+.peage-demo .inst-foot{display:flex;flex-wrap:wrap;gap:10px 18px;justify-content:space-between;align-items:center;padding:12px 4px 2px;font:.85rem/1.3 var(--f-mono);color:#93a9bf}
+.peage-demo .inst-foot b{color:#7dffb0;font-weight:400;font-size:1.3rem}
+.peage-demo .tl-ctrl .btn{border:0;cursor:pointer}
+@media (max-width:900px){.peage-demo .demo{grid-template-columns:1fr}}
+@media (max-width:480px){.peage-demo .inst-head{letter-spacing:.06em;font-size:.62rem}.peage-demo .inst-head span{white-space:nowrap}}

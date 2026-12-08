@@ -184,29 +184,6 @@ nav.menu a{padding:14px 8px;border-bottom:1px solid #ffffff14;border-radius:0;fo
 .led.al.on{background:#ff6a5a;box-shadow:0 0 8px #ff6a5a}
 .bar{flex:none;width:34px;height:8px;border-radius:2px;background:#173a2c;overflow:hidden;display:block}
 .bar i{display:block;height:100%;width:0;background:#e9c46a;transition:width .3s}
-/* TOLL lane */
-.seg{display:flex;gap:4px;padding:3px;border-radius:99px;background:#ffffff10;margin:0 2px 10px;flex-wrap:wrap}
-.seg button{flex:1 1 auto;border:0;border-radius:99px;padding:9px 12px;background:transparent;color:#c9d9e8;font:600 .85rem/1 var(--f-body);cursor:pointer}
-.seg button[aria-pressed="true"]{background:var(--amber);color:#1c1200}
-#tlSvg{display:block;width:100%;height:auto;border-radius:10px;background:#16304a}
-#tlSvg .lbl{font:11px var(--f-mono);fill:#93a9bf}
-#tlSvg .lbl.dk{fill:#0d1a26}
-#tlSvg .plate{font:13px var(--f-mono);fill:#f5a71b;letter-spacing:.08em}
-#tlSvg .wire{fill:none;stroke:#ffffff26;stroke-width:1.5;stroke-dasharray:3 3;transition:stroke .2s}
-#tlSvg .wire.hot{stroke:#f5a71b;stroke-dasharray:none;stroke-width:2.5}
-#tlSvg .loop{fill:none;stroke:#7dffb055;stroke-width:2;stroke-dasharray:6 5;transition:stroke .2s,fill .2s}
-#tlSvg .loop.on{stroke:#7dffb0;fill:#7dffb018}
-#tlSvg .beam{stroke:#ff6a5a;stroke-width:1.5;stroke-dasharray:4 4;opacity:.45}
-#tlSvg .beam.cut{opacity:1;stroke-width:3;stroke-dasharray:none}
-#tlArm{transform-box:fill-box;transform-origin:50% 0;transition:transform .7s cubic-bezier(.5,0,.3,1)}
-#tlArm.up{transform:scaleY(.07)}
-.tl-ctrl{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;padding:12px 2px 4px;font:.85rem/1.3 var(--f-mono);color:#c9d9e8}
-.tl-ctrl .btn{padding:11px 18px;font-size:.92rem}
-.tl-ctrl .btn:disabled{opacity:.4;cursor:default}
-.tl-log{list-style:none;margin:8px 0 0;padding:10px 12px;border-radius:10px;background:#04110a;font:.8rem/1.55 var(--f-mono);color:#7dffb0;min-height:9.6em;display:flex;flex-direction:column;justify-content:flex-end}
-.tl-log li{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.tl-log li time{color:#4f8a6a;margin-right:8px}
-.tl-log li.am{color:#f5a71b}
 /* SOFTWEIGHT teaser */
 .sw{display:grid;grid-template-columns:auto 1fr auto;gap:30px;align-items:center;background:#fff;border:1px solid var(--edge);border-radius:18px;padding:clamp(20px,4vw,40px);position:relative;z-index:1;box-shadow:0 20px 40px #0f1d2b10}
 .sw img{width:96px;height:96px}
