@@ -6,6 +6,21 @@
       "permanent": true
     },
     {
+      "source": "/services/controle-acces-routier",
+      "destination": "/services/controle-acces-routier/",
+      "permanent": true
+    },
+    {
+      "source": "/services/pesage-routier",
+      "destination": "/services/pesage-routier/",
+      "permanent": true
+    },
+    {
+      "source": "/services/classification-automatique-vehicules",
+      "destination": "/services/classification-automatique-vehicules/",
+      "permanent": true
+    },
+    {
       "source": "/services/systemes-de-peage",
       "destination": "/services/systemes-de-peage/",
       "permanent": true
