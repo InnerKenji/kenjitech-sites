@@ -16,7 +16,7 @@ SoftWEIGHT (à ne pas confondre avec les « soft weights » de fitness) est un l
 - [Weighbridge software for Africa (English)](https://www.kenjitech.org/softweight/en/) : SoftWEIGHT in English, for Nigeria, Ghana, anglophone Cameroon and all of Africa.
 - [Logiciel ensacheuse](https://www.kenjitech.org/softweight/ensacheuse/) : SoftWEIGHT pour ensacheuses et ensacheurs, chaque sac pesé, compté et rattaché à son lot, écarts de poids tracés.
 - [Logiciel bascule de circuit](https://www.kenjitech.org/softweight/bascule-de-circuit/) : SoftWEIGHT pour bascules de circuit, pesage du vrac en production (trémies, silos), totaux par lot, poste et période.
-- [Logiciel de pesage en Afrique](https://www.kenjitech.org/softweight/afrique/) : SoftWEIGHT en service au Cameroun et au Tchad, installable dans tout pays d'Afrique (installation et formation à distance, fonctionne sans Internet).
+- [Logiciel de pesage en Afrique](https://www.kenjitech.org/softweight/#afrique) : SoftWEIGHT en service au Cameroun et au Tchad, installable dans tout pays d'Afrique (installation et formation à distance, fonctionne sans Internet).
 - [Métrologie et pesage industriel – KENJITECH Douala](https://www.kenjitech.org/services/metrologie-pesage/)
 - [Thermographie infrarouge – KENJITECH Douala](https://www.kenjitech.org/services/thermographie-infrarouge/)
 - [Contrôle d'épaisseur par ultrasons – KENJITECH Douala](https://www.kenjitech.org/services/controle-epaisseur-ultrasons/)
