@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#012a4c">
 <title>Logiciel ensacheuse : pesage et traçabilité des sacs</title>
-<meta name="description" content="SoftWEIGHT, logiciel pour ensacheuse et ensacheur : chaque sac pesé, compté et rattaché à son lot. Écarts de poids tracés. Conçu au Cameroun par KENJITECH.">
+<meta name="description" content="SoftWEIGHT, logiciel pour ensacheuse : chaque sac pesé, compté et rattaché à son lot, traçabilité de la bascule de circuit à l'expédition. Par KENJITECH.">
 <link rel="canonical" href="https://www.kenjitech.org/softweight/ensacheuse/">
 <link rel="icon" type="image/svg+xml" href="../assets/softweight.svg">
 <link rel="apple-touch-icon" href="../assets/kenjitech-logo.png">
@@ -84,6 +84,9 @@ ul.checks li::before{content:"✓";position:absolute;left:0;color:var(--amber);f
 table.spec{width:100%;border-collapse:collapse;margin-top:8px}table.spec th,table.spec td{text-align:left;vertical-align:top;padding:12px 14px;border-bottom:1px solid var(--edge)}table.spec th{font:500 .78rem/1.3 var(--f-mono);letter-spacing:.1em;text-transform:uppercase;color:var(--amber-ink)}table.spec td:first-child{font-weight:600;color:var(--h);width:34%}table.spec td{color:var(--dim)}
 .toc{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}.toc a{border:1px solid #ffffff55;border-radius:999px;padding:8px 14px;text-decoration:none;font-size:.9rem;color:#fff}
 @media (max-width:600px){table.spec td:first-child{width:40%}table.spec th,table.spec td{padding:10px 8px;font-size:.92rem}}
+.trace-fig{background:#fff;border:1px solid var(--edge);border-radius:18px;padding:18px;box-shadow:0 18px 40px #0f1d2b12}
+.trace-cap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 18px;margin-top:12px;padding-top:12px;border-top:1px solid var(--edge);font:500 .78rem/1.3 var(--f-mono);letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}.trace-cap b{color:var(--navy)}
+.trace-flow{counter-reset:t;display:grid;gap:14px;margin:22px 0 0;padding:0}.trace-flow li{list-style:none;color:var(--dim);padding-left:40px;position:relative}.trace-flow li::before{counter-increment:t;content:counter(t);position:absolute;left:0;top:0;width:28px;height:28px;border-radius:50%;background:var(--amber);color:#1c1200;font:700 .9rem/28px var(--f-body);text-align:center}.trace-flow b{color:var(--navy)}
 footer{color:var(--dim);font-size:.88rem}footer .wrap{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-between;padding-block:26px}footer b{color:var(--navy)}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://www.kenjitech.org/softweight/ensacheuse/#webpage", "url": "https://www.kenjitech.org/softweight/ensacheuse/", "name": "Logiciel ensacheuse : pesage et traçabilité des sacs", "description": "SoftWEIGHT, logiciel pour ensacheuse et ensacheur : chaque sac pesé, compté et rattaché à son lot. Écarts de poids tracés. Conçu au Cameroun par KENJITECH.", "inLanguage": "fr", "isPartOf": {"@id": "https://www.kenjitech.org/#website"}, "about": {"@id": "https://www.kenjitech.org/softweight/#software"}, "publisher": {"@id": "https://www.kenjitech.org/#organization"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://www.kenjitech.org/softweight/assets/captures/logiciel-de-pesage-par-lot-tracabilite.jpg", "caption": "Logiciel de pesage par lot SoftWEIGHT : traçabilité des sacs d'une ensacheuse"}}, {"@type": "SoftwareApplication", "@id": "https://www.kenjitech.org/softweight/#software", "name": "SoftWEIGHT", "url": "https://www.kenjitech.org/softweight/", "applicationCategory": "BusinessApplication", "applicationSubCategory": "Logiciel de pesage et de traçabilité", "author": {"@id": "https://www.kenjitech.org/#organization"}, "publisher": {"@id": "https://www.kenjitech.org/#organization"}}, {"@type": ["Organization", "ProfessionalService"], "@id": "https://www.kenjitech.org/#organization", "name": "KENJITECH", "alternateName": ["Kenji Tech", "Kenjitech"], "url": "https://www.kenjitech.org/", "logo": "https://www.kenjitech.org/assets/kenjitech-logo.png", "telephone": "+237697787475", "email": "contact@kenjitech.org", "address": {"@type": "PostalAddress", "addressLocality": "Douala", "addressCountry": "CM"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "KENJITECH", "item": "https://www.kenjitech.org/"}, {"@type": "ListItem", "position": 2, "name": "SoftWEIGHT", "item": "https://www.kenjitech.org/softweight/"}, {"@type": "ListItem", "position": 3, "name": "Ensacheuse", "item": "https://www.kenjitech.org/softweight/ensacheuse/"}]}, {"@type": "FAQPage", "@id": "https://www.kenjitech.org/softweight/ensacheuse/#faq", "mainEntity": [{"@type": "Question", "name": "Qu'est-ce qu'un logiciel pour ensacheuse ?", "acceptedAnswer": {"@type": "Answer", "text": "C'est un logiciel qui lit le poids de chaque sac produit par l'ensacheuse, compte les sacs, détecte les écarts de poids et rattache chaque sac à un lot. SoftWEIGHT, conçu au Cameroun par KENJITECH, fait tout cela et produit les tickets, états et rapports."}}, {"@type": "Question", "name": "SoftWEIGHT fonctionne-t-il avec mon ensacheuse ou mon ensacheur ?", "acceptedAnswer": {"@type": "Answer", "text": "Oui, dès que l'indicateur de pesage communique. SoftWEIGHT lit tous les indicateurs du marché en RS232, RS422, RS485, USB, Bluetooth, TCP/IP ou Modbus, quelle que soit la marque de l'ensacheuse."}}, {"@type": "Question", "name": "Peut-on suivre l'ensachage du cacao, du café ou du riz ?", "acceptedAnswer": {"@type": "Answer", "text": "Oui. SoftWEIGHT trace les lots de cacao, café, riz, coton, arachide, engrais, ciment ou farine, de la réception jusqu'à l'empotage et l'export."}}, {"@type": "Question", "name": "Que se passe-t-il si Internet coupe ?", "acceptedAnswer": {"@type": "Answer", "text": "L'ensachage continue normalement en réseau local. Les données se synchronisent automatiquement vers le serveur en ligne au retour de la connexion."}}, {"@type": "Question", "name": "Qui installe le logiciel ?", "acceptedAnswer": {"@type": "Answer", "text": "KENJITECH, à Douala, installe SoftWEIGHT, le relie à vos indicateurs et forme vos opérateurs, sur site au Cameroun ou à distance partout en Afrique."}}]}]}</script>
@@ -115,6 +118,69 @@ footer{color:var(--dim);font-size:.88rem}footer .wrap{display:flex;flex-wrap:wra
 </div>
 <figure style="margin:40px 0 0;display:grid;gap:10px"><img src="../assets/captures/logiciel-de-pesage-par-lot-tracabilite.jpg" alt="Logiciel de pesage par lot SoftWEIGHT : traçabilité des sacs d&#x27;une ensacheuse" width="1600" height="900" loading="lazy" style="width:100%;height:auto;border:1px solid var(--edge);border-radius:14px;box-shadow:0 14px 40px #023d6e1a"><figcaption style="color:var(--dim);font-size:.95rem">Logiciel de pesage par lot SoftWEIGHT : traçabilité des sacs d'une ensacheuse</figcaption></figure>
 </div></section>
+<section id="tracabilite" class="wm left">
+<div class="wrap two">
+<div>
+<p class="eyebrow">Traçabilité de l'ensachage</p>
+<h2 style="margin:14px 0 18px">De la bascule de circuit au sac expédié</h2>
+<p class="txt">SoftWEIGHT trace l'ensachage dans le même logiciel que les autres pesages du site. L'ensacheuse et la bascule de circuit sont reliées au poste de pesage et à la base centrale du site, comme les ponts-bascules : chaque pesée garde son produit, son lot, son opérateur, sa date et son heure.</p>
+<ol class="trace-flow">
+<li><b>Réception.</b> La matière arrive par camion et est pesée sur le pont-bascule, avec son fournisseur et son produit.</li>
+<li><b>Bascule de circuit.</b> Le vrac est pesé dans le circuit de production, sur trémie, silo ou bascule intermédiaire : chaque passage est enregistré et rattaché au lot.</li>
+<li><b>Ensacheuse.</b> Chaque sac est pesé, compté et rattaché au même lot. Les sacs hors tolérance sont détectés et tracés.</li>
+<li><b>Expédition.</b> Les sacs sortent par le pont-bascule. Les quantités de chaque étape sont dans la même base : vous suivez le produit du camion au sac.</li>
+</ol>
+<p class="txt" style="margin-top:18px">Avec l'option web, les pesées de l'ensacheuse et de la bascule de circuit sont synchronisées vers le serveur en ligne : la direction, le siège ou un client autorisé les consultent depuis n'importe où, sur ordinateur ou téléphone. Si Internet coupe, l'ensachage continue en réseau local et tout se synchronise au retour.</p>
+<p class="txt" style="margin-top:12px"><a href="../bascule-de-circuit/" style="color:var(--navy);font-weight:600">Logiciel bascule de circuit →</a></p>
+</div>
+<figure class="trace-fig" style="margin:0">
+<svg viewBox="0 0 520 420" role="img" aria-labelledby="schTitle" style="width:100%;height:auto;display:block"><title id="schTitle">Schéma : ensacheuse, bascule de circuit et ponts-bascules reliés au poste de pesage et à la base centrale du site, synchronisés vers le serveur en ligne</title>
+<rect x="10" y="10" width="330" height="400" rx="14" fill="#f4f7fa" stroke="#d6e0ea"/>
+<text x="26" y="34" font-size="12" fill="#4b5e71" letter-spacing="1.5">SITE · RÉSEAU LOCAL</text>
+<g data-l="1">
+<rect x="30" y="300" width="130" height="20" rx="4" fill="#5f7890"/><rect x="50" y="276" width="70" height="24" rx="3" fill="#023d6e"/><rect x="120" y="282" width="22" height="18" rx="3" fill="#f5a71b"/>
+<text x="95" y="340" text-anchor="middle" font-size="12" fill="#0f1d2b">Pont-bascule 1</text>
+<rect x="200" y="250" width="110" height="74" rx="8" fill="#ffffff" stroke="#023d6e" stroke-width="2"/>
+<rect x="214" y="262" width="82" height="34" rx="3" fill="#04110a"/><text x="290" y="285" text-anchor="end" font-family="monospace" font-size="15" fill="#7dffb0">42360</text>
+<text x="255" y="314" text-anchor="middle" font-size="11" fill="#0f1d2b">Poste de pesage</text>
+<line x1="160" y1="300" x2="200" y2="290" stroke="#023d6e" stroke-width="2"/>
+<rect x="214" y="336" width="82" height="22" rx="11" fill="#023d6e"/><text x="255" y="351" text-anchor="middle" font-size="10.5" fill="#fff">Base de données</text>
+</g>
+<g data-l="2">
+<line x1="255" y1="250" x2="255" y2="196" stroke="#0b5a9e" stroke-width="2" stroke-dasharray="5 5"/>
+<line x1="170" y1="196" x2="320" y2="196" stroke="#0b5a9e" stroke-width="2" stroke-dasharray="5 5"/>
+<rect x="200" y="150" width="56" height="38" rx="5" fill="#fff" stroke="#0b5a9e" stroke-width="2"/><rect x="208" y="157" width="40" height="22" rx="2" fill="#dbe7f3"/>
+<rect x="268" y="150" width="56" height="38" rx="5" fill="#fff" stroke="#0b5a9e" stroke-width="2"/><rect x="276" y="157" width="40" height="22" rx="2" fill="#dbe7f3"/>
+<text x="262" y="140" text-anchor="middle" font-size="11" fill="#0f1d2b">Postes de consultation</text>
+</g>
+<g data-l="3">
+<rect x="30" y="196" width="130" height="16" rx="4" fill="#5f7890"/><rect x="50" y="176" width="70" height="20" rx="3" fill="#023d6e"/>
+<text x="95" y="230" text-anchor="middle" font-size="11" fill="#0f1d2b">Pont-bascule 2</text>
+<path d="M34 62h44l-10 20H44z" fill="#0b5a9e"/><rect x="48" y="82" width="16" height="16" rx="2" fill="#f5a71b"/>
+<text x="56" y="116" text-anchor="middle" font-size="11" fill="#0f1d2b">Ensacheuse</text>
+<path d="M118 58h50l-12 22h-26z" fill="#0b5a9e"/><rect x="136" y="80" width="14" height="14" fill="#023d6e"/>
+<text x="143" y="116" text-anchor="middle" font-size="11" fill="#0f1d2b">Bascule de circuit</text>
+<path d="M160 204 C185 214,190 250,200 262" stroke="#023d6e" stroke-width="2" fill="none"/>
+<path d="M64 122 C80 190,170 230,206 256" stroke="#023d6e" stroke-width="1.5" fill="none" stroke-dasharray="3 4"/>
+<path d="M150 122 C160 180,200 220,214 250" stroke="#023d6e" stroke-width="1.5" fill="none" stroke-dasharray="3 4"/>
+<text x="255" y="378" text-anchor="middle" font-size="10" fill="#023d6e">base centrale du site</text>
+</g>
+<g data-l="4">
+<path d="M300 347 C352 340,352 150,404 112" stroke="#1d8a52" stroke-width="2.5" fill="none" stroke-dasharray="6 6" id="wanPath"/>
+<path d="M398 92 a22 22 0 0 1 42 -8 a17 17 0 1 1 5 34 h-52 a14 14 0 0 1 5 -26z" fill="#fff" stroke="#1d8a52" stroke-width="2"/>
+<text x="430" y="142" text-anchor="middle" font-size="11" fill="#0f1d2b">Serveur en ligne</text>
+<path d="M430 150 V196" stroke="#1d8a52" stroke-width="2" stroke-dasharray="4 4"/>
+<rect x="394" y="200" width="64" height="40" rx="4" fill="#fff" stroke="#1d8a52" stroke-width="2"/><rect x="386" y="240" width="80" height="6" rx="2" fill="#1d8a52"/>
+<rect x="474" y="196" width="30" height="52" rx="6" fill="#fff" stroke="#1d8a52" stroke-width="2"/>
+<text x="448" y="272" text-anchor="middle" font-size="11" fill="#0f1d2b">Direction, siège, clients</text>
+<text x="448" y="288" text-anchor="middle" font-size="10" fill="#4b5e71">partout dans le monde</text>
+<circle r="5" fill="#1d8a52"><animateMotion dur="2.4s" repeatCount="indefinite"><mpath href="#wanPath"/></animateMotion></circle>
+</g>
+</svg>
+<figcaption class="trace-cap"><span>Version affichée</span><b>04 · Option web et synchronisation</b></figcaption>
+</figure>
+</div>
+</section>
 <section class="blue"><div class="wrap two">
 <div><p class="eyebrow">Pourquoi SoftWEIGHT</p><h2 style="margin:14px 0 18px">Conçu au Cameroun par KENJITECH</h2>
 <p class="txt">SoftWEIGHT est édité par KENJITECH, à Douala. C'est le logiciel de pesage leader en Afrique centrale : plus de 100 licences distribuées et plus de 10 millions de pesées enregistrées.</p></div>
