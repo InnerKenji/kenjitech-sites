@@ -1,8 +1,8 @@
 /* Suivi Google Ads : compte les demandes de contact (WhatsApp, appel, e-mail, formulaire).
    Pour l'activer, remplir AW (ID du compte) et LABEL (etiquette de l'action de conversion). */
 (function(){
-var AW='';     // ex. 'AW-123456789'
-var LABEL='';  // ex. 'AbC-D_efG12hIjk'
+var AW='AW-18547862799'; // ID du compte Google Ads
+var LABEL='';  // vide : l'action « contact » de Google Ads se declenche sur l'evenement 'contact'
 if(!AW)return;
 var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id='+AW;document.head.appendChild(s);
 window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}window.gtag=gtag;

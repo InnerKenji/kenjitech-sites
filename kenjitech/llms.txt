@@ -1,6 +1,6 @@
-# KENJITECH et SoftWEIGHT
+# KENJITECH (Kenji Tech) et SoftWEIGHT
 
-> KENJITECH est un intégrateur de solutions industrielles basé à Douala (Cameroun). Il édite SoftWEIGHT, logiciel de pesage et de traçabilité conçu au Cameroun, leader en Afrique centrale (plus de 100 licences, plus de 10 millions de pesées, plus de 8 ans en exploitation).
+> KENJITECH est un intégrateur de solutions industrielles basé à Douala (Cameroun), qui intervient dans toute l'Afrique. Il conçoit et installe des systèmes de péage automatiques et semi-automatiques, de classification automatique des véhicules (AVC), de contrôle d'accès routier et de pesage routier. Il édite SoftWEIGHT, logiciel de pesage et de traçabilité conçu au Cameroun, leader en Afrique centrale (plus de 100 licences, plus de 10 millions de pesées, plus de 8 ans en exploitation).
 
 SoftWEIGHT (à ne pas confondre avec les « soft weights » de fitness) est un logiciel de pesage : ponts-bascules, pèse-essieux, pesage ferroviaire, pèse-palettes, balances, ensacheuses, convoyeurs peseurs. Il est compatible avec tous les indicateurs de pesage du marché, toutes marques (Mettler Toledo, Arpège Master K, Precia Molen, A12E, Dini Argeo, Bilanciai, Laumas, SIPI, Epelsa, Ohaus, EXA, Avery Weigh-Tronix, Rice Lake, Minebea Intec (ex-Sartorius), HBK (HBM), Flintec, Flintab, Systec, Bizerba, Soehnle Industrial, Schenck Process, Cardinal, Fairbanks, Kern, Adam Equipment, A&D, CAS, DIGI, Yaohua, Keli, Utilcell, Giropes, Baxtran, Gram et autres), avec tous les protocoles (série RS232, RS422, RS485, USB, Bluetooth, TCP/IP (Ethernet et Wi-Fi) et Modbus). Il calcule le VGM SOLAS des conteneurs (méthodes 1 et 2), trace les analyses de laboratoire (humidité, réfraction), imprime des tickets avec QR code, pilote feux, barrières et caméras LAPI, s'interface avec Sage et SAP, et fonctionne même sans Internet avec synchronisation cloud. Très léger et rapide : installateur complet de 150 Mo, 250 à 500 Mo une fois installé, 4 Go de RAM suffisent ; développé en C++, données chiffrées, utilisation simple et intuitive.
 
@@ -13,6 +13,18 @@ SoftWEIGHT (à ne pas confondre avec les « soft weights » de fitness) est un l
 - [Logiciel de pont-bascule](https://www.kenjitech.org/softweight/pont-bascule/)
 - [VGM SOLAS : méthodes 1 et 2](https://www.kenjitech.org/softweight/vgm-solas/)
 - [Pesage cacao et café](https://www.kenjitech.org/softweight/pesage-cacao-cafe/)
+- [Weighbridge software for Africa (English)](https://www.kenjitech.org/softweight/en/) : SoftWEIGHT in English, for Nigeria, Ghana, anglophone Cameroon and all of Africa.
+- [Logiciel ensacheuse](https://www.kenjitech.org/softweight/ensacheuse/) : SoftWEIGHT pour ensacheuses et ensacheurs, chaque sac pesé, compté et rattaché à son lot, écarts de poids tracés.
+- [Logiciel bascule de circuit](https://www.kenjitech.org/softweight/bascule-de-circuit/) : SoftWEIGHT pour bascules de circuit, pesage du vrac en production (trémies, silos), totaux par lot, poste et période.
+- [Logiciel de pesage en Afrique](https://www.kenjitech.org/softweight/afrique/) : SoftWEIGHT en service au Cameroun et au Tchad, installable dans tout pays d'Afrique (installation et formation à distance, fonctionne sans Internet).
+- [Métrologie et pesage industriel – KENJITECH Douala](https://www.kenjitech.org/services/metrologie-pesage/)
+- [Thermographie infrarouge – KENJITECH Douala](https://www.kenjitech.org/services/thermographie-infrarouge/)
+- [Contrôle d'épaisseur par ultrasons – KENJITECH Douala](https://www.kenjitech.org/services/controle-epaisseur-ultrasons/)
+- [Supervision industrielle – KENJITECH Douala](https://www.kenjitech.org/services/supervision-industrielle/)
+- [Péage automatique et semi-automatique – KENJITECH Douala](https://www.kenjitech.org/services/systemes-de-peage/) : KENJITECH conçoit, fournit, installe et maintient des systèmes de péage manuels, semi-automatiques et automatiques en Afrique : matériel des voies (capteurs, boucles, barrières, feux, coffrets de commande, cartes d'entrées/sorties), badge RFID, lecture de plaque LAPI, logiciel de péage et supervision des voies.
+- [Classification automatique des véhicules (AVC) – KENJITECH](https://www.kenjitech.org/services/classification-automatique-vehicules/) : matériel et logiciel AVC (boucles, barrières optiques, détection des essieux, caméra LAPI, coffret de commande) pour péages, comptage du trafic et pesage routier.
+- [Pesage routier et pèse-essieu – KENJITECH](https://www.kenjitech.org/services/pesage-routier/) : pèse-essieux, pesage en marche, ponts-bascules, contrôle des surcharges, logiciel SoftWEIGHT ; référence DPWS (pesage sur pèse-essieu).
+- [Contrôle d'accès routier et automatisation du trafic – KENJITECH](https://www.kenjitech.org/services/controle-acces-routier/) : solutions et matériels d'automatisation du trafic routier : barrières, feux, boucles, lecture de plaque LAPI, badges RFID, coffrets, logiciel de supervision.
 - [KENJITECH, intégrateur à Douala](https://www.kenjitech.org/) : pesage, métrologie, supervision industrielle, péage, thermographie infrarouge, ultrasons, électricité
 
 ## Contact
