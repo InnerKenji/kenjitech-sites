@@ -135,12 +135,12 @@ KENJITECH, éditeur de SoftWEIGHT, est basé à Douala (Cameroun).
 
 ## Guide d'utilisation (mode d'emploi opérateur)
 
-Page : https://www.kenjitech.org/softweight/guide-utilisation/ (guide complet en ligne + 3 PDF : version actuelle à saisie rapide, version à listes déroulantes, première version).
+Page : https://www.kenjitech.org/softweight/guide-utilisation/ (guide complet en ligne + 3 PDF : version 3.7 à saisie rapide, version 3.6 à listes déroulantes, version 1.5).
 - Connexion : bouton Connexion de l'accueil, Identifiant, Mot de passe, VALIDER.
 - 1re pesée : icône camion, bouton Pesage, immatriculation sans espace, OK ; Mouvement (ENTREE, SORTIE, TRANSFERT) et Produit obligatoires ; VALIDER LE POIDS (kg) puis ENREGISTRER. La pesée passe dans l'onglet « Pesée de premier passage ».
 - 2e pesée : même immatriculation via Pesage, ou double clic sur la pesée en attente ; VALIDER LE POIDS, ENREGISTRER, ticket PDF. Poids net = écart entre les deux pesées ; écart = poids net moins poids déclaré du bon.
 - Fiches : menu Edition > Client, Fournisseur, Transporteur, Site client, Produit ; codes automatiques CLT1, f1, p001.
-- Saisie rapide (version actuelle) : taper un morceau du nom ou du code dans Client, Produit, Fournisseur, Transporteur, Provenance, Destination ; seule une ligne existante est acceptée.
+- Saisie rapide (version 3.7) : taper un morceau du nom ou du code dans Client, Produit, Fournisseur, Transporteur, Provenance, Destination ; seule une ligne existante est acceptée.
 - Tickets : réimpression par double clic dans « Pesee terminée » (mention DUPLICATA) ; ticket de 1re pesée par Fichier > Imprimer (mention PREMIÈRE PESÉE).
 - États : filtres par date, mouvement, client, produit, fournisseur, transporteur, provenance, destination, immatriculation, écart ; tri par en-tête ; exports Excel et PDF ; Statistiques / Graphes.
 
