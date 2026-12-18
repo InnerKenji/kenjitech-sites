@@ -369,6 +369,21 @@
       "source": "/softweight/videos/logiciel-pesage-cacao-cafe",
       "destination": "/softweight/videos/logiciel-pesage-cacao-cafe/",
       "permanent": true
+    },
+    {
+      "source": "/softweight/assets/guides/Guide-operateur-SoftWEIGHT-pont-bascule-version-actuelle.pdf",
+      "destination": "/softweight/assets/guides/Guide-utilisation-SoftWEIGHT-pont-bascule-version-3.7.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/softweight/assets/guides/Guide-operateur-SoftWEIGHT-pont-bascule-version-listes-deroulantes.pdf",
+      "destination": "/softweight/assets/guides/Guide-utilisation-SoftWEIGHT-pont-bascule-version-3.6.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/softweight/assets/guides/Guide-operateur-SoftWEIGHT-pont-bascule-premiere-version.pdf",
+      "destination": "/softweight/assets/guides/Guide-utilisation-SoftWEIGHT-pont-bascule-version-1.5.pdf",
+      "permanent": true
     }
   ]
 }
