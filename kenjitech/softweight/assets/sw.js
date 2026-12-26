@@ -136,7 +136,7 @@ const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.targ
 document.querySelectorAll('.rv').forEach(el=>{if(el.getBoundingClientRect().top>innerHeight){el.classList.add('pre');io.observe(el)}})})();
 $('#demoForm').addEventListener('submit',e=>{e.preventDefault();const f=e.target;if(!f.nom.value.trim()){f.nom.focus();return}
 const lines=[...f.querySelectorAll('input,select,textarea')].filter(x=>x.value.trim()).map(x=>{const l=x.closest('label');return (l?l.childNodes[0].textContent.trim():x.name)+' : '+x.value.trim()});
-const txt='Bonjour KENJITECH,\n'+lines.join('\n');window.open('https://wa.me/237697787475?text='+encodeURIComponent(txt),'_blank','noopener');
+const txt='Bonjour KENJITECH,\n'+lines.join('\n');const wa='https://wa.me/237697787475?text='+encodeURIComponent(txt);if(e.agentInvoked&&e.respondWith){e.respondWith(Promise.resolve('Demande prête. Ouvrir ce lien pour l\'envoyer à KENJITECH par WhatsApp : '+wa+' (ou par e-mail à contact@kenjitech.org, téléphone +237 697 78 74 75).'))}window.open('https://wa.me/237697787475?text='+encodeURIComponent(txt),'_blank','noopener');
 const s=$('#sent');s.hidden=false;s.innerHTML='Merci. WhatsApp s\'ouvre avec votre demande déjà rédigée : il ne reste qu\'à l\'envoyer. Vous pouvez aussi écrire à <a href="mailto:contact@kenjitech.org?cc=kenjikarim@gmail.com&subject='+encodeURIComponent('Demande depuis le site')+'&body='+encodeURIComponent(txt)+'">contact@kenjitech.org</a>.'});
 (function(){const D='assets/captures/',SETS={
 pont:{pesage:[
@@ -191,7 +191,7 @@ Object.values(G).forEach(a=>a.forEach(it=>{if(it.f.length>1)it.f.forEach(n=>{con
 function show(i){const it=G[g][i];k=0;clearInterval(timer);img.src=D+it.f[0]+'.jpg';img.alt='Logiciel de pesage SoftWEIGHT : '+it.t;tt.textContent=it.t;tx.textContent=it.d;
 th.querySelectorAll('button').forEach((b,j)=>b.setAttribute('aria-current',j===i));
 if(it.f.length>1&&!reduce)timer=setInterval(()=>{k=(k+1)%it.f.length;img.src=D+it.f[k]+'.jpg'},1400)}
-function build(){th.innerHTML='';G[g].forEach((it,i)=>{const b=document.createElement('button');b.type='button';b.setAttribute('role','listitem');
+function build(){th.innerHTML='';G[g].forEach((it,i)=>{const b=document.createElement('button');b.type='button';
 b.innerHTML='<img src="'+D+'mini/'+it.f[it.f.length-1]+'.jpg" alt="" loading="lazy" width="800" height="450"><span></span>';b.querySelector('span').textContent=it.t;b.onclick=()=>show(i);th.appendChild(b)});show(0)}
 box.querySelectorAll('.cap-tabs button').forEach(b=>b.onclick=()=>{box.querySelectorAll('.cap-tabs button').forEach(x=>x.setAttribute('aria-selected',x===b));g=b.dataset.g;build()});
 box.querySelector('.cap-zoom').onclick=()=>{if(!dlg||!dlg.showModal){window.open(img.src,'_blank','noopener');return}
