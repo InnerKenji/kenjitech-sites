@@ -210,7 +210,7 @@
 <p class="for">Groupes multisites, directions à distance</p></div>
 </div>
 <div class="ver-fig" aria-label="Schéma de l'installation selon la version">
-<svg viewBox="0 0 520 420" role="img">
+<svg viewBox="0 0 520 420" role="img" aria-label="Schéma de l'installation SoftWEIGHT selon la version : postes de pesage, base centrale en réseau local et synchronisation web">
 <rect x="10" y="10" width="330" height="400" rx="14" fill="#f4f7fa" stroke="#d6e0ea"/>
 <text x="26" y="34" font-size="12" fill="#4b5e71" letter-spacing="1.5">SITE · RÉSEAU LOCAL</text>
 <!-- level 1 -->
@@ -276,7 +276,7 @@
 </div>
 <figure class="cap-main"><button type="button" class="cap-zoom" aria-label="Agrandir la capture"><img class="cap-img" src="assets/captures/logiciel-de-pesage-pont-bascule.jpg" alt="Logiciel de pesage pont-bascule SoftWEIGHT : pesée d'un camion" width="1600" height="900" loading="lazy" decoding="async"></button>
 <figcaption><b class="cap-title">Pesée d’un camion sur pont-bascule</b><span class="cap-txt">L'afficheur lit l'indicateur du pont-bascule en direct, par échelons de 20 kg : ici de 8 260 kg à 31 520 kg. On valide le poids, puis on enregistre la pesée.</span></figcaption></figure>
-<div class="cap-thumbs" role="list"></div>
+<div class="cap-thumbs" role="group" aria-label="Miniatures des captures"></div>
 </div>
 <h3 class="cap-h" id="captures-pesage-par-lot">SoftWEIGHT Pesage par lot en usine</h3>
 <p class="cap-intro">La version de SoftWEIGHT pour le pesage par lot en usine : pesée des lots et palettes sur balance ou pèse-palette, suivi des lots, rapports, états et stock. Elle peut recevoir le module optionnel de gestion comptable : caisse, comptes clients et fournisseurs, facturation des lots et financements.</p>
@@ -288,7 +288,7 @@
 </div>
 <figure class="cap-main"><button type="button" class="cap-zoom" aria-label="Agrandir la capture"><img class="cap-img" src="assets/captures/logiciel-de-pesage-pese-palette.jpg" alt="Logiciel de pesage pour pèse-palette et usine SoftWEIGHT : pesée par lot" width="1600" height="900" loading="lazy" decoding="async"></button>
 <figcaption><b class="cap-title">Pesée par lot sur balance</b><span class="cap-txt">L'afficheur suit la charge en direct : ici de 968 kg à 3 567 kg. On valide le poids, puis on enregistre le lot.</span></figcaption></figure>
-<div class="cap-thumbs" role="list"></div>
+<div class="cap-thumbs" role="group" aria-label="Miniatures des captures"></div>
 </div>
 <p class="cap-more"><a href="captures/">Voir toutes les captures d'écran de SoftWEIGHT →</a> · <a href="guide-utilisation/">Guide d'utilisation et mode d'emploi →</a></p>
 </div>
@@ -481,9 +481,9 @@
 <div class="coord"><span>Brochures à télécharger (PDF)</span><b><a href="/assets/brochures/Brochure-KENJITECH.pdf" download target="_blank" rel="noopener" style="color:inherit">⬇ Brochure KENJITECH</a></b><b><a href="/assets/brochures/Brochure-SoftWEIGHT.pdf" download target="_blank" rel="noopener" style="color:inherit">⬇ Brochure SoftWEIGHT</a></b></div>
 <a class="btn btn-amber" href="https://wa.me/237697787475" target="_blank" rel="noopener" style="margin-top:18px">Écrire sur WhatsApp</a>
 </div>
-<form class="demo" id="demoForm" novalidate>
-<div class="f2"><label for="f-nom">Nom<input id="f-nom" name="nom" autocomplete="name"></label><label for="f-ste">Entreprise<input id="f-ste" name="entreprise" autocomplete="organization"></label></div>
-<div class="f2"><label for="f-tel">Téléphone<input id="f-tel" name="tel" type="tel" autocomplete="tel"></label><label for="f-pays">Pays<input id="f-pays" name="pays" value="Cameroun"></label></div>
+<form class="demo" id="demoForm" novalidate toolname="demander_devis_kenjitech" tooldescription="Prépare une demande de devis ou de démonstration pour le logiciel de pesage SoftWEIGHT (démonstration, devis, licence). La demande est rédigée dans WhatsApp vers KENJITECH (+237 697 78 74 75, Douala, Cameroun) : l'utilisateur doit encore appuyer sur Envoyer.">
+<div class="f2"><label for="f-nom">Nom<input id="f-nom" name="nom" autocomplete="name" required toolparamdescription="Nom et prénom de la personne qui demande"></label><label for="f-ste">Entreprise<input id="f-ste" name="entreprise" autocomplete="organization"></label></div>
+<div class="f2"><label for="f-tel">Téléphone<input id="f-tel" name="tel" type="tel" autocomplete="tel" toolparamdescription="Numéro de téléphone ou WhatsApp, avec indicatif pays"></label><label for="f-pays">Pays<input id="f-pays" name="pays" value="Cameroun"></label></div>
 <div class="f2"><label for="f-eq">Équipement principal<select id="f-eq" name="equipement"><option>Pont-bascule</option><option>Ensacheuse</option><option>Convoyeur peseur</option><option>Bascule de circuit</option><option>Pèse-essieu</option><option>Pèse-palette / VGM</option><option>Pesage ferroviaire</option><option>Balance</option><option>Autre projet</option></select></label>
 <label for="f-ver">Version envisagée<select id="f-ver" name="version"><option>Monoposte local</option><option>Multiposte</option><option>Multipont / multi-équipements</option><option>Option web et synchronisation</option><option>Je ne sais pas encore</option></select></label></div>
 <label for="f-msg">Votre installation<textarea id="f-msg" name="message" placeholder="Nombre de postes, marque de l'indicateur, nombre de sites, logiciel de gestion (Sage, SAP…)"></textarea></label>
